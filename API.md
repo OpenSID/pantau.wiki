@@ -50,8 +50,8 @@ https://pantau.opensid.my.id/index.php/api/wilayah/kodedesa?kode={KODE-DESA}&tok
 TESTING RESPONSE API SERVER :
 Menggunakan aplikasi POSTMAN https://www.postman.com/downloads/
 
-Metode Request : GET
-KEY dan VALUE dientry ke PARAMS
+* Metode Request : GET
+* KEY dan VALUE dientry ke PARAMS
 KEY = token, id, nama, kode
 VALUE = TOKEN ADMIN, TOKEN PENGGUNA, ID PELANGGAN, ID PENGGUNA, NAMA dan KODE PROVINSI / KABUPATEN / KECAMATAN / DESA
 

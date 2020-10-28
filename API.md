@@ -42,4 +42,4 @@ KEY dan VALUE dientry ke PARAMS
 KEY = token, id, nama, kode
 VALUE = TOKEN ADMIN, TOKEN PENGGUNA, ID PELANGGAN, ID PENGGUNA, NAMA dan KODE PROVINSI / KABUPATEN / KECAMATAN / DESA
 postman
-https://user-images.githubusercontent.com/10391199/96697511-3343f780-13b6-11eb-8237-3ba0305f53ed.PNG
+[[https://user-images.githubusercontent.com/10391199/96697511-3343f780-13b6-11eb-8237-3ba0305f53ed.PNG]]
